@@ -1,0 +1,28 @@
+seed 0: train 33483, test 5628, classes in test ['c2', 'chat', 'filetransfer', 'streaming', 'voip'], held out: netflix:capture1; rdp:capture1; rsync:newcapture1; scp:newcapture1; sftp:capture4; skype-chat:capture45; ssh:capture2; voip:capture2; youtube:capture3
+E12 Majority               s0 f1=0.020
+E12 KNN                    s0 f1=0.793
+E12 RandomForest           s0 f1=0.932
+E12 GradBoost              s0 f1=0.964
+E12 DF-CNN                 s0 f1=0.895
+E12 CEMA-Net-lite          s0 f1=0.393
+E12 AECCN                  s0 f1=0.368
+E12 AECCN (oracle label)   s0 f1=0.999
+seed 1: train 35204, test 3907, classes in test ['c2', 'chat', 'filetransfer', 'streaming', 'voip'], held out: netflix:capture2; rdp:capture4; rsync:capture1; scp:capture1; sftp:capture2; skype-chat:capture2; ssh:capture1; voip:capture1; youtube:capture2
+E12 Majority               s1 f1=0.005
+E12 KNN                    s1 f1=0.719
+E12 RandomForest           s1 f1=0.827
+E12 GradBoost              s1 f1=0.839
+E12 DF-CNN                 s1 f1=0.783
+E12 CEMA-Net-lite          s1 f1=0.317
+E12 AECCN                  s1 f1=0.259
+E12 AECCN (oracle label)   s1 f1=0.975
+seed 2: train 33977, test 5134, classes in test ['c2', 'chat', 'filetransfer', 'streaming', 'voip'], held out: netflix:capture1; rdp:capture1; rsync:capture3; scp:newcapture1; sftp:capture3; skype-chat:capture2; ssh:capture1; voip:capture3; youtube:capture2
+E12 Majority               s2 f1=0.004
+E12 KNN                    s2 f1=0.684
+E12 RandomForest           s2 f1=0.823
+E12 GradBoost              s2 f1=0.839
+E12 DF-CNN                 s2 f1=0.769
+E12 CEMA-Net-lite          s2 f1=0.330
+E12 AECCN                  s2 f1=0.320
+E12 AECCN (oracle label)   s2 f1=1.000
+done

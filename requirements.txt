@@ -1,0 +1,8 @@
+# Tested with Python 3.14 (any Python 3.10+ should work). Versions in comments are the ones used for the report.
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4      # report: 1.9.1
+torch>=2.1             # report: 2.14, CPU only (no GPU needed)
+matplotlib>=3.8
+dpkt>=1.9.8            # reads the pcap files

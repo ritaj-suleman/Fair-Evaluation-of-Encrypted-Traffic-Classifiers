@@ -1,0 +1,15 @@
+shortcut,model,level,mean,std
+"capture position (file index, start rank)",GradBoost,L1,1.0,0.0
+"capture position (file index, start rank)",GradBoost,L2,0.5394414425215154,0.15265475311948756
+"capture position (file index, start rank)",RandomForest,L1,1.0,0.0
+"capture position (file index, start rank)",RandomForest,L2,0.6321402727272134,0.21721187000475747
+majority class,Majority,L1,0.1237596374551233,0.0
+majority class,Majority,L2,0.12940874068180566,0.02256497002736628
+ports/protocol,GradBoost,L1,0.411845239829628,0.010213579317903069
+ports/protocol,GradBoost,L2,0.4067849963853149,0.026396817122155036
+ports/protocol,RandomForest,L1,0.378540370007965,0.007451177328992746
+ports/protocol,RandomForest,L2,0.40396918591135983,0.032849399426118156
+time in capture,GradBoost,L1,0.6272272388656898,0.006861167704824529
+time in capture,GradBoost,L2,0.3810719256710405,0.043969340656699565
+time in capture,RandomForest,L1,0.7646864594963514,0.002535874177146607
+time in capture,RandomForest,L2,0.3254182208269423,0.05278182000622678

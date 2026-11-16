@@ -1,0 +1,25 @@
+level,model,seed,n_test,acc,macro_f1,held_out
+L2-session,Majority,0,5628,0.05383795309168443,0.02043500252908447,netflix:capture1; rdp:capture1; rsync:newcapture1; scp:newcapture1; sftp:capture4; skype-chat:capture45; ssh:capture2; voip:capture2; youtube:capture3
+L2-session,KNN,0,5628,0.8558990760483298,0.7925068626119793,netflix:capture1; rdp:capture1; rsync:newcapture1; scp:newcapture1; sftp:capture4; skype-chat:capture45; ssh:capture2; voip:capture2; youtube:capture3
+L2-session,RandomForest,0,5628,0.951137171286425,0.9315087696730402,netflix:capture1; rdp:capture1; rsync:newcapture1; scp:newcapture1; sftp:capture4; skype-chat:capture45; ssh:capture2; voip:capture2; youtube:capture3
+L2-session,GradBoost,0,5628,0.9703269367448472,0.9639692156324413,netflix:capture1; rdp:capture1; rsync:newcapture1; scp:newcapture1; sftp:capture4; skype-chat:capture45; ssh:capture2; voip:capture2; youtube:capture3
+L2-session,DF-CNN,0,5628,0.8862828713574982,0.8954954116129127,netflix:capture1; rdp:capture1; rsync:newcapture1; scp:newcapture1; sftp:capture4; skype-chat:capture45; ssh:capture2; voip:capture2; youtube:capture3
+L2-session,CEMA-Net-lite,0,5628,0.5556147832267235,0.3934667827630463,netflix:capture1; rdp:capture1; rsync:newcapture1; scp:newcapture1; sftp:capture4; skype-chat:capture45; ssh:capture2; voip:capture2; youtube:capture3
+L2-session,AECCN,0,5628,0.5597014925373134,0.3682002456074443,netflix:capture1; rdp:capture1; rsync:newcapture1; scp:newcapture1; sftp:capture4; skype-chat:capture45; ssh:capture2; voip:capture2; youtube:capture3
+L2-session,AECCN (oracle label),0,5628,0.9994669509594882,0.9987011846245919,netflix:capture1; rdp:capture1; rsync:newcapture1; scp:newcapture1; sftp:capture4; skype-chat:capture45; ssh:capture2; voip:capture2; youtube:capture3
+L2-session,Majority,1,3907,0.013565395444074738,0.005353535353535353,netflix:capture2; rdp:capture4; rsync:capture1; scp:capture1; sftp:capture2; skype-chat:capture2; ssh:capture1; voip:capture1; youtube:capture2
+L2-session,KNN,1,3907,0.7578704888661377,0.7185214270400226,netflix:capture2; rdp:capture4; rsync:capture1; scp:capture1; sftp:capture2; skype-chat:capture2; ssh:capture1; voip:capture1; youtube:capture2
+L2-session,RandomForest,1,3907,0.8326081392372664,0.8269651432719082,netflix:capture2; rdp:capture4; rsync:capture1; scp:capture1; sftp:capture2; skype-chat:capture2; ssh:capture1; voip:capture1; youtube:capture2
+L2-session,GradBoost,1,3907,0.8484770923982595,0.8387324673256021,netflix:capture2; rdp:capture4; rsync:capture1; scp:capture1; sftp:capture2; skype-chat:capture2; ssh:capture1; voip:capture1; youtube:capture2
+L2-session,DF-CNN,1,3907,0.827489122088559,0.7830092485469422,netflix:capture2; rdp:capture4; rsync:capture1; scp:capture1; sftp:capture2; skype-chat:capture2; ssh:capture1; voip:capture1; youtube:capture2
+L2-session,CEMA-Net-lite,1,3907,0.27949833631942667,0.3169150129825799,netflix:capture2; rdp:capture4; rsync:capture1; scp:capture1; sftp:capture2; skype-chat:capture2; ssh:capture1; voip:capture1; youtube:capture2
+L2-session,AECCN,1,3907,0.3137957512157666,0.2594113825270915,netflix:capture2; rdp:capture4; rsync:capture1; scp:capture1; sftp:capture2; skype-chat:capture2; ssh:capture1; voip:capture1; youtube:capture2
+L2-session,AECCN (oracle label),1,3907,0.9959047862810341,0.9751575585612464,netflix:capture2; rdp:capture4; rsync:capture1; scp:capture1; sftp:capture2; skype-chat:capture2; ssh:capture1; voip:capture1; youtube:capture2
+L2-session,Majority,2,5134,0.010323334631865992,0.0040871409292461925,netflix:capture1; rdp:capture1; rsync:capture3; scp:newcapture1; sftp:capture3; skype-chat:capture2; ssh:capture1; voip:capture3; youtube:capture2
+L2-session,KNN,2,5134,0.8180755746007012,0.6841144432506033,netflix:capture1; rdp:capture1; rsync:capture3; scp:newcapture1; sftp:capture3; skype-chat:capture2; ssh:capture1; voip:capture3; youtube:capture2
+L2-session,RandomForest,2,5134,0.864433190494741,0.8226749174360052,netflix:capture1; rdp:capture1; rsync:capture3; scp:newcapture1; sftp:capture3; skype-chat:capture2; ssh:capture1; voip:capture3; youtube:capture2
+L2-session,GradBoost,2,5134,0.860148032723023,0.8391552645321164,netflix:capture1; rdp:capture1; rsync:capture3; scp:newcapture1; sftp:capture3; skype-chat:capture2; ssh:capture1; voip:capture3; youtube:capture2
+L2-session,DF-CNN,2,5134,0.8153486560186989,0.7689471849890813,netflix:capture1; rdp:capture1; rsync:capture3; scp:newcapture1; sftp:capture3; skype-chat:capture2; ssh:capture1; voip:capture3; youtube:capture2
+L2-session,CEMA-Net-lite,2,5134,0.4285157771717959,0.3304564005842121,netflix:capture1; rdp:capture1; rsync:capture3; scp:newcapture1; sftp:capture3; skype-chat:capture2; ssh:capture1; voip:capture3; youtube:capture2
+L2-session,AECCN,2,5134,0.4250097389949357,0.32004590033961133,netflix:capture1; rdp:capture1; rsync:capture3; scp:newcapture1; sftp:capture3; skype-chat:capture2; ssh:capture1; voip:capture3; youtube:capture2
+L2-session,AECCN (oracle label),2,5134,1.0,1.0,netflix:capture1; rdp:capture1; rsync:capture3; scp:newcapture1; sftp:capture3; skype-chat:capture2; ssh:capture1; voip:capture3; youtube:capture2

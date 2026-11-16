@@ -1,0 +1,21 @@
+E9 DF-CNN nonVPN L1 ep10 s0 test=0.629 train=0.623
+E9 DF-CNN nonVPN L1 ep30 s0 test=0.794 train=0.784
+E9 DF-CNN nonVPN L2 ep10 s0 test=0.733 train=0.723
+E9 DF-CNN nonVPN L2 ep30 s0 test=0.818 train=0.901
+E9 DF-CNN nonVPN L1 ep10 s1 test=0.768 train=0.772
+E9 DF-CNN nonVPN L1 ep30 s1 test=0.875 train=0.900
+E9 DF-CNN nonVPN L2 ep10 s1 test=0.752 train=0.729
+E9 DF-CNN nonVPN L2 ep30 s1 test=0.806 train=0.734
+E9 DF-CNN nonVPN L1 ep10 s2 test=0.754 train=0.756
+E9 DF-CNN nonVPN L1 ep30 s2 test=0.890 train=0.895
+E9 DF-CNN nonVPN L2 ep10 s2 test=0.725 train=0.712
+E9 DF-CNN nonVPN L2 ep30 s2 test=0.768 train=0.746
+E9 DF-CNN nonVPN L1 ep10 s3 test=0.736 train=0.729
+E9 DF-CNN nonVPN L1 ep30 s3 test=0.898 train=0.893
+E9 DF-CNN nonVPN L2 ep10 s3 test=0.715 train=0.730
+E9 DF-CNN nonVPN L2 ep30 s3 test=0.836 train=0.910
+E9 DF-CNN nonVPN L1 ep10 s4 test=0.727 train=0.732
+E9 DF-CNN nonVPN L1 ep30 s4 test=0.885 train=0.885
+E9 DF-CNN nonVPN L2 ep10 s4 test=0.770 train=0.737
+E9 DF-CNN nonVPN L2 ep30 s4 test=0.843 train=0.894
+done

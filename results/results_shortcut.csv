@@ -1,0 +1,43 @@
+shortcut,model,level,seed,acc,macro_f1
+majority class,Majority,L1,0,0.44801431736833136,0.1237596374551233
+"capture position (file index, start rank)",RandomForest,L1,0,1.0,1.0
+"capture position (file index, start rank)",GradBoost,L1,0,1.0,1.0
+time in capture,RandomForest,L1,0,0.8147264359979547,0.7617591716483011
+time in capture,GradBoost,L1,0,0.7253281063575934,0.6334999686200808
+ports/protocol,RandomForest,L1,0,0.5755922958922789,0.38006237921842645
+ports/protocol,GradBoost,L1,0,0.5926367820010227,0.4127107622691496
+majority class,Majority,L2,0,0.525558925963375,0.1378010162751307
+"capture position (file index, start rank)",RandomForest,L2,0,0.7428378833838895,0.5135711151803362
+"capture position (file index, start rank)",GradBoost,L2,0,0.6907089091113358,0.39892301590298435
+time in capture,RandomForest,L2,0,0.5662285136501517,0.38624864904179684
+time in capture,GradBoost,L2,0,0.6064487136276823,0.4122457247209191
+ports/protocol,RandomForest,L2,0,0.6191439164138861,0.366794249730721
+ports/protocol,GradBoost,L2,0,0.6415009549488822,0.4061930347912662
+majority class,Majority,L1,1,0.44801431736833136,0.1237596374551233
+"capture position (file index, start rank)",RandomForest,L1,1,1.0,1.0
+"capture position (file index, start rank)",GradBoost,L1,1,1.0,1.0
+time in capture,RandomForest,L1,1,0.8173683313448099,0.766087675595557
+time in capture,GradBoost,L1,1,0.7203852053860577,0.6198997800567134
+ports/protocol,RandomForest,L1,1,0.5803647520027271,0.3851130315773395
+ports/protocol,GradBoost,L1,1,0.5956195670700528,0.4215985158993686
+majority class,Majority,L2,1,0.5783767038413878,0.14657507360157015
+"capture position (file index, start rank)",RandomForest,L2,1,0.8595621643948782,0.5000168771894141
+"capture position (file index, start rank)",GradBoost,L2,1,0.8082403965303594,0.5175355730420095
+time in capture,RandomForest,L2,1,0.5549359768690624,0.2982687035161867
+time in capture,GradBoost,L2,1,0.6546881453944651,0.40019019301478576
+ports/protocol,RandomForest,L2,1,0.6123502684840975,0.42908360831672726
+ports/protocol,GradBoost,L2,1,0.6130731102850062,0.4334728156988935
+majority class,Majority,L1,2,0.44801431736833136,0.1237596374551233
+"capture position (file index, start rank)",RandomForest,L1,2,1.0,1.0
+"capture position (file index, start rank)",GradBoost,L1,2,1.0,1.0
+time in capture,RandomForest,L1,2,0.8186466678029657,0.766212531245196
+time in capture,GradBoost,L1,2,0.7201295380944265,0.6282819679202749
+ports/protocol,RandomForest,L1,2,0.5724390659621612,0.3704456992281291
+ports/protocol,GradBoost,L1,2,0.5915288904039543,0.401226441320366
+majority class,Majority,L2,2,0.3506674945669047,0.10385013216871623
+"capture position (file index, start rank)",RandomForest,L2,2,0.947842285004657,0.8828328258118899
+"capture position (file index, start rank)",GradBoost,L2,2,0.8807823657249302,0.7018657386195521
+time in capture,RandomForest,L2,2,0.40693883886991616,0.2917373099228433
+time in capture,GradBoost,L2,2,0.43674324743868365,0.33077985927741677
+ports/protocol,RandomForest,L2,2,0.5416019869605713,0.4160296996866313
+ports/protocol,GradBoost,L2,2,0.5118751940391183,0.380689138665785

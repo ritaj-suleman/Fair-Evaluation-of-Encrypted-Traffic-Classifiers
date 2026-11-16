@@ -1,0 +1,9 @@
+app,main_wrong
+netflix,filetransfer
+rdp,filetransfer
+rsync,streaming
+scp,streaming
+sftp,streaming
+ssh,filetransfer
+vimeo,filetransfer
+youtube,filetransfer

@@ -1,0 +1,43 @@
+duplicates removed: N = 39111, repeated samples = 0
+E10 duplicates removed   GradBoost          s0 f1=0.957
+E10 duplicates removed   KNN (L1 distance)  s0 f1=0.868
+E10 duplicates removed   GradBoost          s1 f1=0.956
+E10 duplicates removed   KNN (L1 distance)  s1 f1=0.866
+E10 duplicates removed   GradBoost          s2 f1=0.958
+E10 duplicates removed   KNN (L1 distance)  s2 f1=0.860
+E10 duplicates removed   GradBoost          s3 f1=0.957
+E10 duplicates removed   KNN (L1 distance)  s3 f1=0.864
+E10 duplicates removed   GradBoost          s4 f1=0.956
+E10 duplicates removed   KNN (L1 distance)  s4 f1=0.867
+E10 duplicates removed   GradBoost          s5 f1=0.959
+E10 duplicates removed   KNN (L1 distance)  s5 f1=0.869
+E10 duplicates removed   GradBoost          s6 f1=0.962
+E10 duplicates removed   KNN (L1 distance)  s6 f1=0.868
+E10 duplicates removed   GradBoost          s7 f1=0.958
+E10 duplicates removed   KNN (L1 distance)  s7 f1=0.866
+E10 duplicates removed   GradBoost          s8 f1=0.956
+E10 duplicates removed   KNN (L1 distance)  s8 f1=0.867
+E10 duplicates removed   GradBoost          s9 f1=0.956
+E10 duplicates removed   KNN (L1 distance)  s9 f1=0.858
+duplicates kept: N = 39838, repeated samples = 798
+E10 duplicates kept      GradBoost          s0 f1=0.955
+E10 duplicates kept      KNN (L1 distance)  s0 f1=0.862
+E10 duplicates kept      GradBoost          s1 f1=0.957
+E10 duplicates kept      KNN (L1 distance)  s1 f1=0.861
+E10 duplicates kept      GradBoost          s2 f1=0.961
+E10 duplicates kept      KNN (L1 distance)  s2 f1=0.865
+E10 duplicates kept      GradBoost          s3 f1=0.955
+E10 duplicates kept      KNN (L1 distance)  s3 f1=0.860
+E10 duplicates kept      GradBoost          s4 f1=0.956
+E10 duplicates kept      KNN (L1 distance)  s4 f1=0.868
+E10 duplicates kept      GradBoost          s5 f1=0.958
+E10 duplicates kept      KNN (L1 distance)  s5 f1=0.862
+E10 duplicates kept      GradBoost          s6 f1=0.962
+E10 duplicates kept      KNN (L1 distance)  s6 f1=0.864
+E10 duplicates kept      GradBoost          s7 f1=0.956
+E10 duplicates kept      KNN (L1 distance)  s7 f1=0.863
+E10 duplicates kept      GradBoost          s8 f1=0.958
+E10 duplicates kept      KNN (L1 distance)  s8 f1=0.865
+E10 duplicates kept      GradBoost          s9 f1=0.959
+E10 duplicates kept      KNN (L1 distance)  s9 f1=0.864
+done

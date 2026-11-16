@@ -1,0 +1,21 @@
+work,dataset,protocol,reported,metric
+Paper 3 CLET,ISCX-VPN,random split,0.886,accuracy
+Paper 7 CEMA-Net,ISCX-VPN2016,random split,0.982,accuracy
+Paper 8 AECCN,USTC-TFC2016,random split,0.98,accuracy
+Paper 9 CL-MetaFlow,ISCX VPN+Tor,"5-way 5-shot, new classes",0.62,macro-F1
+Paper 4 (shallow baseline vs big models),"ISCX-VPN, USTC-TFC",correct per-flow split,,scores collapse
+This work: RandomForest,VNAT (subset),L1 random split,0.939827017292807,macro-F1
+This work: RandomForest,VNAT (subset),L2 split by file,0.8692524467053081,macro-F1
+This work: RandomForest,VNAT (subset),L3a non-VPN→VPN,0.2574064747000313,macro-F1
+This work: GradBoost,VNAT (subset),L1 random split,0.9576189580516316,macro-F1
+This work: GradBoost,VNAT (subset),L2 split by file,0.8738902714740961,macro-F1
+This work: GradBoost,VNAT (subset),L3a non-VPN→VPN,0.2580189962177023,macro-F1
+This work: DF-CNN,VNAT (subset),L1 random split,0.8819023317336366,macro-F1
+This work: DF-CNN,VNAT (subset),L2 split by file,0.7724927531109431,macro-F1
+This work: DF-CNN,VNAT (subset),L3a non-VPN→VPN,0.2717393230339941,macro-F1
+This work: CEMA-Net-lite,VNAT (subset),L1 random split,0.41436580224616437,macro-F1
+This work: CEMA-Net-lite,VNAT (subset),L2 split by file,0.352829257478979,macro-F1
+This work: CEMA-Net-lite,VNAT (subset),L3a non-VPN→VPN,0.14922755393555728,macro-F1
+This work: AECCN,VNAT (subset),L1 random split,0.3703287916649062,macro-F1
+This work: AECCN,VNAT (subset),L2 split by file,0.34858115191687006,macro-F1
+This work: AECCN,VNAT (subset),L3a non-VPN→VPN,0.1461058290605188,macro-F1

@@ -1,0 +1,19 @@
+E15 K= 5 GradBoost  s0 f1=0.863
+E15 K= 5 DF-CNN     s0 f1=0.788
+E15 K=10 GradBoost  s0 f1=0.880
+E15 K=10 DF-CNN     s0 f1=0.811
+E15 K=20 GradBoost  s0 f1=0.903
+E15 K=20 DF-CNN     s0 f1=0.851
+E15 K= 5 GradBoost  s1 f1=0.639
+E15 K= 5 DF-CNN     s1 f1=0.655
+E15 K=10 GradBoost  s1 f1=0.634
+E15 K=10 DF-CNN     s1 f1=0.641
+E15 K=20 GradBoost  s1 f1=0.627
+E15 K=20 DF-CNN     s1 f1=0.675
+E15 K= 5 GradBoost  s2 f1=0.902
+E15 K= 5 DF-CNN     s2 f1=0.848
+E15 K=10 GradBoost  s2 f1=0.904
+E15 K=10 DF-CNN     s2 f1=0.871
+E15 K=20 GradBoost  s2 f1=0.904
+E15 K=20 DF-CNN     s2 f1=0.885
+done

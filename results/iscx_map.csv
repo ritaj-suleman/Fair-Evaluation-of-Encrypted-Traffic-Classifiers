@@ -1,0 +1,10 @@
+file,application,class,windows_kept
+vpn_facebook_audio2.pcap,facebook_audio,voip,600
+vpn_facebook_chat1a.pcap,facebook_chat,chat,600
+vpn_facebook_chat1b.pcap,facebook_chat,chat,600
+vpn_ftps_A.pcap,ftps,filetransfer,600
+vpn_ftps_B.pcap,ftps,filetransfer,600
+vpn_hangouts_audio1.pcap,hangouts_audio,voip,600
+vpn_hangouts_audio2.pcap,hangouts_audio,voip,600
+vpn_hangouts_chat1a.pcap,hangouts_chat,chat,600
+vpn_hangouts_chat1b.pcap,hangouts_chat,chat,600

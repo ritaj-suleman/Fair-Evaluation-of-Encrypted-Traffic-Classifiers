@@ -1,0 +1,7 @@
+count,true,predicted
+262,filetransfer,streaming
+132,streaming,filetransfer
+14,chat,streaming
+13,streaming,c2
+13,filetransfer,c2
+12,c2,streaming
